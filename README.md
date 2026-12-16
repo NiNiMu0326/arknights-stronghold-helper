@@ -10,7 +10,7 @@
 
 ## 快速安装与使用（普通用户）
 
-1. 前往本仓库右侧 **[Releases](../../releases)** 页面，下载最新的 Windows 安装包 `卫戍助手-Setup-vX.Y.Z.exe`。
+1. 前往本仓库右侧 **[Releases](../../releases)** 页面，下载最新的 Windows 安装包 `StrongholdHelper-Setup-vX.Y.Z.exe`。
 2. 双击安装包，按向导选择 **默认安装路径**（`%LOCALAPPDATA%\Programs\卫戍助手`，无需管理员权限）或 **自选任意安装路径**，支持创建桌面快捷方式与 Windows 标准卸载。
 3. 打开软件即可使用：
    - **默认小队**：首次启动自带空「默认小队」与「全干员全装备（测试）」两套编队，便于立即测试商店高亮识别。
@@ -113,7 +113,7 @@ GITHUB_REPO = "NiNiMu0326/arknights-stronghold-helper"
 python packaging/build_release.py
 ```
 
-构建完成后将在 `release/` 下生成单文件安装程序 `卫戍助手-Setup-v0.1.0.exe`（支持默认路径安装、自选路径浏览、桌面快捷方式、控制面板卸载与保留存档覆盖升级）。若本机或 CI 已安装 Inno Setup 6（`ISCC.exe`），脚本会自动优先使用 `packaging/installer.iss` 编译，否则自动使用内置图形化安装向导编译。
+构建完成后将在 `release/` 下生成单文件安装程序 `卫戍助手-Setup-v0.1.0.exe`（支持默认路径安装、自选路径浏览、桌面快捷方式、控制面板卸载与保留存档覆盖升级）。上传到 GitHub Release 时资产名使用 ASCII 的 `StrongholdHelper-Setup-vX.Y.Z.exe`（GitHub 会去掉资产名中的非 ASCII 字符）。若本机或 CI 已安装 Inno Setup 6（`ISCC.exe`），脚本会自动优先使用 `packaging/installer.iss` 编译，否则自动使用内置图形化安装向导编译。
 
 ### 4. 游戏版本更新后同步最新数据
 

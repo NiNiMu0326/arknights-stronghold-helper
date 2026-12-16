@@ -401,11 +401,7 @@ class InstallerApp(object):
         tk.Label(
             hdr, text="%s %s 安装程序" % (APP_NAME, ver_tag),
             bg=self.HDR_BG, fg=self.FG, font=("Microsoft YaHei UI", 12, "bold"),
-        ).pack(anchor="w", padx=20, pady=(12, 2))
-        tk.Label(
-            hdr, text="选择安装目录，点击「安装」继续。",
-            bg=self.HDR_BG, fg=self.DIM, font=("Microsoft YaHei UI", 9),
-        ).pack(anchor="w", padx=20, pady=(0, 12))
+        ).pack(anchor="w", padx=20, pady=(14, 14))
         tk.Frame(self.root, bg=self.SEP, height=1).pack(fill="x")
 
         # 主体区（标准浅灰底）
@@ -436,10 +432,11 @@ class InstallerApp(object):
         self.chk_desktop.pack(anchor="w", pady=(0, 14))
 
         # 进度条与状态
+        # The status line is only shown once installation starts; a permanent
+        # "ready" line above the bar is unusual in Windows installers.
         self.lbl_status = tk.Label(
-            body, text="准备就绪。", bg=self.BG, fg=self.DIM, font=("Microsoft YaHei UI", 9),
+            body, text="", bg=self.BG, fg=self.DIM, font=("Microsoft YaHei UI", 9),
         )
-        self.lbl_status.pack(anchor="w", pady=(0, 4))
         self.pbar = ttk.Progressbar(body, maximum=100, value=0)
         self.pbar.pack(fill="x")
 
@@ -507,6 +504,7 @@ class InstallerApp(object):
         self._installing = True
         for w in (self.ent_dir, self.btn_browse, self.chk_desktop, self.btn_install, self.btn_cancel):
             w.config(state="disabled")
+        self.lbl_status.pack(anchor="w", pady=(0, 4), before=self.pbar)
         self.lbl_status.config(fg=self.FG, text="正在安装，请稍候…")
 
         def _worker():
@@ -538,8 +536,8 @@ class InstallerApp(object):
         self._done = True
         self.pbar["value"] = 100
         self.lbl_status.config(fg="#107c10", text="安装完成。")
-        self.btn_install.config(state="normal", text="完成")
-        self.btn_cancel.config(state="disabled")
+        # Close on our own once the install is done, like a standard setup wizard.
+        self.root.after(600, self.root.destroy)
 
     def _on_install_fail(self, err):
         self._installing = False

@@ -1,0 +1,3015 @@
+{
+  "version": 1,
+  "season": "卫戍协议·规程 序列I",
+  "mode": "终极模拟",
+  "source": "卫戍协议·规程 V3_1_1",
+  "enemy_types": [
+    "致命",
+    "隐匿",
+    "元素",
+    "频次",
+    "折射",
+    "复苏",
+    "飞行",
+    "持续",
+    "特异"
+  ],
+  "fixed_round_enemies": {
+    "1": [
+      "源石虫"
+    ]
+  },
+  "endgame_fixed_by_boss": {
+    "14": {
+      "假想敌：胄": [
+        "假想敌：胄",
+        "重装防御组长",
+        "刺胄之弹"
+      ],
+      "假想敌：铳": [
+        "假想敌：铳",
+        "愧悔魂灵圣杯"
+      ],
+      "假想敌：管": [
+        "假想敌：管",
+        "堂皇",
+        "“余音”",
+        "“裂管之音”/“断弦之音”"
+      ],
+      "盐风主教昆图斯": [
+        "盐风主教昆图斯",
+        "复核洋流使者"
+      ],
+      "阿利斯泰尔，帝国余晖": [
+        "阿利斯泰尔，帝国余晖",
+        "“萨科塔昂首”"
+      ],
+      "“萨米的意志”": [
+        "“萨米的意志”",
+        "冰爆源石虫",
+        "游击队盾卫"
+      ],
+      "假想敌：械": [
+        "假想敌：械",
+        "搏命享受者",
+        "量变之械",
+        "冲击之械"
+      ],
+      "假想敌：茧": [
+        "假想敌：茧",
+        "恶尘源石虫",
+        "淤困之茧"
+      ],
+      "假想敌：鳍": [
+        "假想敌：鳍",
+        "纤核漂游者"
+      ],
+      "矩兽": [
+        "矩兽",
+        "山海众秘使",
+        "后兽"
+      ]
+    },
+    "15": {
+      "假想敌：胄": [
+        "假想敌：胄",
+        "“帝国的甲胄”",
+        "“斩胄之剑”",
+        "“破胄之锤”",
+        "刺胄之弹"
+      ],
+      "假想敌：铳": [
+        "假想敌：铳",
+        "假想敌：淤困",
+        "“碎铳之簧”"
+      ],
+      "假想敌：管": [
+        "假想敌：管",
+        "假想敌：再生",
+        "假想敌：弦",
+        "“余音”"
+      ],
+      "假想敌：械": [
+        "假想敌：械",
+        "搏命享受者",
+        "量变之械",
+        "冲击之械"
+      ],
+      "假想敌：茧": [
+        "假想敌：茧",
+        "假想敌：丛生",
+        "淤困之茧"
+      ],
+      "假想敌：鳍": [
+        "假想敌：鳍",
+        "假想敌：淤困"
+      ]
+    }
+  },
+  "slot_base_scores": {
+    "地面首领": {
+      "name": "孽罪奇美拉",
+      "hidden_score": 27150
+    },
+    "地面精锐": {
+      "name": "“灵幛”",
+      "hidden_score": 21150
+    },
+    "地面普通": {
+      "name": "萨卡兹枯朽前锋",
+      "hidden_score": 6620
+    },
+    "空中首领": {
+      "name": "暴鸰",
+      "hidden_score": 8540
+    },
+    "空中精锐": {
+      "name": "寒霜",
+      "hidden_score": 8890
+    },
+    "空中普通": {
+      "name": "妖怪",
+      "hidden_score": 3800
+    }
+  },
+  "round_active_slots": {
+    "1": [
+      "N"
+    ],
+    "2": [
+      "N"
+    ],
+    "3": [
+      "N",
+      "E"
+    ],
+    "4": [
+      "N",
+      "E",
+      "S"
+    ],
+    "5": [
+      "N",
+      "E",
+      "S"
+    ],
+    "6": [
+      "N",
+      "E",
+      "S"
+    ],
+    "7": [
+      "N",
+      "E",
+      "S"
+    ],
+    "8": [
+      "N",
+      "E",
+      "S"
+    ],
+    "9": [
+      "N",
+      "E",
+      "S"
+    ],
+    "10": [
+      "N",
+      "E",
+      "S"
+    ],
+    "11": [
+      "N",
+      "E",
+      "S"
+    ],
+    "12": [
+      "N",
+      "E",
+      "S"
+    ],
+    "13": [
+      "N",
+      "E",
+      "S"
+    ],
+    "14": [
+      "N",
+      "E",
+      "S"
+    ],
+    "15": [
+      "N",
+      "E",
+      "S"
+    ]
+  },
+  "groups": [
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "first",
+      "group_index": 1,
+      "name": "残党乐团管乐家",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        0.0,
+        33.3333
+      ],
+      "slots": {
+        "S": "残党乐团管乐家",
+        "E": "残党乐团鼓手",
+        "N": "残党乐团圆号手"
+      },
+      "scores": {
+        "S": 17780,
+        "E": 12150,
+        "N": 9395
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1375_ltnclr",
+        "N": "enemy_1373_ltnhor",
+        "E": "enemy_1376_ltndru"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "first",
+      "group_index": 2,
+      "name": "“投石机”",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        33.3333,
+        66.6667
+      ],
+      "slots": {
+        "S": "“投石机”",
+        "E": "“喷射罐”",
+        "N": "访问团新兵"
+      },
+      "scores": {
+        "S": 16160,
+        "E": 13200,
+        "N": 7600
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1388_wingnt",
+        "N": "enemy_1381_winman",
+        "E": "enemy_1385_winbom"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "first",
+      "group_index": 3,
+      "name": "冰原卫法者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        66.6667,
+        100.0
+      ],
+      "slots": {
+        "S": "冰原卫法者",
+        "E": "冰爆源石虫·α",
+        "N": "雪怪小队"
+      },
+      "scores": {
+        "S": 8900,
+        "E": 6700,
+        "N": 5500
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1191_krgrg",
+        "N": "enemy_1064_snsbr",
+        "E": "enemy_1067_snslime_2"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "second",
+      "group_index": 1,
+      "name": "战线推进者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.125,
+      "p_range_pct": [
+        0.0,
+        12.5
+      ],
+      "slots": {
+        "S": "战线推进者",
+        "E": "重弩突袭者",
+        "N": "速射轻弩手"
+      },
+      "scores": {
+        "S": 24750,
+        "E": 8720,
+        "N": 6820
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1406_chghmr",
+        "N": "enemy_1403_gunsho",
+        "E": "enemy_1404_msnip"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "second",
+      "group_index": 2,
+      "name": "巫王乐团管乐家",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.125,
+      "p_range_pct": [
+        12.5,
+        25.0
+      ],
+      "slots": {
+        "S": "巫王乐团管乐家",
+        "E": "巫王乐团鼓手",
+        "N": "巫王乐团圆号手"
+      },
+      "scores": {
+        "S": 20280,
+        "E": 14800,
+        "N": 10795
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1375_ltnclr_2",
+        "N": "enemy_1373_ltnhor_2",
+        "E": "enemy_1376_ltndru_2"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "second",
+      "group_index": 3,
+      "name": "“榴弹炮”",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.125,
+      "p_range_pct": [
+        25.0,
+        37.5
+      ],
+      "slots": {
+        "S": "“榴弹炮”",
+        "E": "“喷爆罐”",
+        "N": "访问团老兵"
+      },
+      "scores": {
+        "S": 19210,
+        "E": 18250,
+        "N": 10400
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1388_wingnt_2",
+        "N": "enemy_1381_winman_2",
+        "E": "enemy_1385_winbom_2"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "second",
+      "group_index": 4,
+      "name": "冰原御法者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.125,
+      "p_range_pct": [
+        37.5,
+        50.0
+      ],
+      "slots": {
+        "S": "冰原御法者",
+        "E": "冰爆源石虫·α",
+        "N": "雪怪小队"
+      },
+      "scores": {
+        "S": 12200,
+        "E": 6700,
+        "N": 5500
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1191_krgrg_2",
+        "N": "enemy_1064_snsbr",
+        "E": "enemy_1067_snslime_2"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "second",
+      "group_index": 5,
+      "name": "寻路者信使",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.125,
+      "p_range_pct": [
+        50.0,
+        62.5
+      ],
+      "slots": {
+        "S": "寻路者信使",
+        "E": "寻路者阵地破坏者",
+        "N": "寻路者狙击手"
+      },
+      "scores": {
+        "S": 21680,
+        "E": 19600,
+        "N": 5450
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1219_mtrbty",
+        "N": "enemy_1213_mtrsnp",
+        "E": "enemy_1216_cansld"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "second",
+      "group_index": 6,
+      "name": "马特奥的近卫",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.125,
+      "p_range_pct": [
+        62.5,
+        75.0
+      ],
+      "slots": {
+        "S": "马特奥的近卫",
+        "E": "速射劲弩手",
+        "N": "联合政府军犬pro"
+      },
+      "scores": {
+        "S": 35190,
+        "E": 8280,
+        "N": 5760
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1409_bdguad_2",
+        "N": "enemy_1401_pogpro_2",
+        "E": "enemy_1403_gunsho_2"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "second",
+      "group_index": 7,
+      "name": "注能魂灵法骸",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.125,
+      "p_range_pct": [
+        75.0,
+        87.5
+      ],
+      "slots": {
+        "S": "注能魂灵法骸",
+        "E": "聚焦魂灵残迹",
+        "N": "魂灵涡流"
+      },
+      "scores": {
+        "S": 22050,
+        "E": 11350,
+        "N": 5450
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1431_lrmzrd",
+        "N": "enemy_1428_lrsoul",
+        "E": "enemy_1429_lrwzrd"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "second",
+      "group_index": 8,
+      "name": "粹影魂灵法骸",
+      "terrain": "地面",
+      "weight": 0,
+      "prob": 0.0,
+      "p_range_pct": [
+        87.5,
+        87.5
+      ],
+      "slots": {
+        "S": "粹影魂灵法骸",
+        "E": "棱镜魂灵残迹",
+        "N": "魂灵涡流"
+      },
+      "scores": {
+        "S": 26550,
+        "E": 13350,
+        "N": 5450
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1431_lrmzrd_2",
+        "N": "enemy_1428_lrsoul",
+        "E": "enemy_1429_lrwzrd_2"
+      }
+    },
+    {
+      "enemy_type": "致命",
+      "is_special": false,
+      "half": "second",
+      "group_index": 9,
+      "name": "假想敌：丛生",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.125,
+      "p_range_pct": [
+        87.5,
+        100.0
+      ],
+      "slots": {
+        "S": "假想敌：丛生",
+        "E": "狂暴凶豕兽",
+        "N": "联合政府军犬pro"
+      },
+      "scores": {
+        "S": 18260,
+        "E": 35650,
+        "N": 5760
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_9040_accrit",
+        "N": "enemy_1401_pogpro_2",
+        "E": "enemy_1309_mhboar_2"
+      }
+    },
+    {
+      "enemy_type": "隐匿",
+      "is_special": false,
+      "half": "first",
+      "group_index": 1,
+      "name": "山海众头目",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        0.0,
+        33.3333
+      ],
+      "slots": {
+        "S": "山海众头目",
+        "E": "隐形弩手",
+        "N": "宿主士兵"
+      },
+      "scores": {
+        "S": 13310,
+        "E": 3460,
+        "N": 4140
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1299_ymkilr",
+        "N": "enemy_1043_zomsbr",
+        "E": "enemy_1019_jshoot"
+      }
+    },
+    {
+      "enemy_type": "隐匿",
+      "is_special": false,
+      "half": "first",
+      "group_index": 2,
+      "name": "节日爵士乐手",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        33.3333,
+        66.6667
+      ],
+      "slots": {
+        "S": "节日爵士乐手",
+        "E": "隐形弩手",
+        "N": "宿主士兵"
+      },
+      "scores": {
+        "S": 14180,
+        "E": 3460,
+        "N": 4140
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_10034_cnvsax",
+        "N": "enemy_1043_zomsbr",
+        "E": "enemy_1019_jshoot"
+      }
+    },
+    {
+      "enemy_type": "隐匿",
+      "is_special": false,
+      "half": "first",
+      "group_index": 3,
+      "name": "扶桥老手",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        66.6667,
+        100.0
+      ],
+      "slots": {
+        "S": "扶桥老手",
+        "E": "架桥船工",
+        "N": "寻险水手"
+      },
+      "scores": {
+        "S": 12590,
+        "E": 9540,
+        "N": 7430
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_10042_prtrop_2",
+        "N": "enemy_10043_sailor",
+        "E": "enemy_10042_prtrop"
+      }
+    },
+    {
+      "enemy_type": "隐匿",
+      "is_special": false,
+      "half": "second",
+      "group_index": 1,
+      "name": "访问团强攻冠军",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        0.0,
+        17.2414
+      ],
+      "slots": {
+        "S": "访问团强攻冠军",
+        "E": "隐形弩手组长",
+        "N": "访问团新兵"
+      },
+      "scores": {
+        "S": 11480,
+        "E": 4700,
+        "N": 7600
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1389_winbab_2",
+        "N": "enemy_1381_winman",
+        "E": "enemy_1019_jshoot_2"
+      }
+    },
+    {
+      "enemy_type": "隐匿",
+      "is_special": false,
+      "half": "second",
+      "group_index": 2,
+      "name": "山海众秘使",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        17.2414,
+        34.4828
+      ],
+      "slots": {
+        "S": "山海众秘使",
+        "E": "隐形弩手组长",
+        "N": "萨卡兹枯朽辟路前锋"
+      },
+      "scores": {
+        "S": 16960,
+        "E": 4700,
+        "N": 7670
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1299_ymkilr_2",
+        "N": "enemy_1422_lrsldr_2",
+        "E": "enemy_1019_jshoot_2"
+      }
+    },
+    {
+      "enemy_type": "隐匿",
+      "is_special": false,
+      "half": "second",
+      "group_index": 3,
+      "name": "重弩突袭者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        34.4828,
+        51.7241
+      ],
+      "slots": {
+        "S": "重弩突袭者",
+        "E": "隐形弩手组长",
+        "N": "潜伏者"
+      },
+      "scores": {
+        "S": 8720,
+        "E": 4700,
+        "N": 4030
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1404_msnip",
+        "N": "enemy_1009_lurker",
+        "E": "enemy_1019_jshoot_2"
+      }
+    },
+    {
+      "enemy_type": "隐匿",
+      "is_special": false,
+      "half": "second",
+      "group_index": 4,
+      "name": "假想敌：骨刺",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        51.7241,
+        68.9655
+      ],
+      "slots": {
+        "S": "假想敌：骨刺",
+        "E": "隐形弩手组长",
+        "N": "业余竞演者"
+      },
+      "scores": {
+        "S": 14880,
+        "E": 4700,
+        "N": 5800
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_9008_acbunn",
+        "N": "enemy_10031_cnvsld",
+        "E": "enemy_1019_jshoot_2"
+      }
+    },
+    {
+      "enemy_type": "隐匿",
+      "is_special": false,
+      "half": "second",
+      "group_index": 5,
+      "name": "家族灭迹人",
+      "terrain": "地面",
+      "weight": 8,
+      "prob": 0.137931,
+      "p_range_pct": [
+        68.9655,
+        82.7586
+      ],
+      "slots": {
+        "S": "家族灭迹人",
+        "E": "隐形弩手组长",
+        "N": "业余竞演者"
+      },
+      "scores": {
+        "S": 18535,
+        "E": 4700,
+        "N": 5800
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1283_sgkill",
+        "N": "enemy_10031_cnvsld",
+        "E": "enemy_1019_jshoot_2"
+      }
+    },
+    {
+      "enemy_type": "隐匿",
+      "is_special": false,
+      "half": "second",
+      "group_index": 6,
+      "name": "假想敌：影役",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        82.7586,
+        100.0
+      ],
+      "slots": {
+        "S": "假想敌：影役",
+        "E": "隐形弩手组长",
+        "N": "宿主士兵"
+      },
+      "scores": {
+        "S": 17020,
+        "E": 4700,
+        "N": 4140
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_9034_acblk",
+        "N": "enemy_1043_zomsbr",
+        "E": "enemy_1019_jshoot_2"
+      }
+    },
+    {
+      "enemy_type": "元素",
+      "is_special": false,
+      "half": "first",
+      "group_index": 1,
+      "name": "控潮术师",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.5,
+      "p_range_pct": [
+        0.0,
+        50.0
+      ],
+      "slots": {
+        "S": "控潮术师",
+        "E": "码头水手",
+        "N": "潜水员"
+      },
+      "scores": {
+        "S": 7780,
+        "E": 16460,
+        "N": 5010
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1161_tidmag",
+        "N": "enemy_1158_divman",
+        "E": "enemy_1160_hvyslr"
+      }
+    },
+    {
+      "enemy_type": "元素",
+      "is_special": false,
+      "half": "first",
+      "group_index": 2,
+      "name": "炽焰源石虫",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.5,
+      "p_range_pct": [
+        50.0,
+        100.0
+      ],
+      "slots": {
+        "S": "炽焰源石虫",
+        "E": "炽焰源石虫",
+        "N": "灼热源石虫"
+      },
+      "scores": {
+        "S": 2200,
+        "E": 2200,
+        "N": 1450
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1305_mhslim_2",
+        "N": "enemy_1305_mhslim",
+        "E": "enemy_1305_mhslim_2"
+      }
+    },
+    {
+      "enemy_type": "元素",
+      "is_special": false,
+      "half": "second",
+      "group_index": 1,
+      "name": "掠海漂移体",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        0.0,
+        17.2414
+      ],
+      "slots": {
+        "S": "掠海漂移体",
+        "E": "骨海漂流体",
+        "N": "骨海漂流体"
+      },
+      "scores": {
+        "S": 23370,
+        "E": 5730,
+        "N": 5730
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_2025_syufo",
+        "N": "enemy_2021_syfish",
+        "E": "enemy_2021_syfish"
+      }
+    },
+    {
+      "enemy_type": "元素",
+      "is_special": false,
+      "half": "second",
+      "group_index": 2,
+      "name": "领潮员",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        17.2414,
+        34.4828
+      ],
+      "slots": {
+        "S": "领潮员",
+        "E": "码头水手长",
+        "N": "潜水员"
+      },
+      "scores": {
+        "S": 10140,
+        "E": 22060,
+        "N": 5010
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1161_tidmag_2",
+        "N": "enemy_1158_divman",
+        "E": "enemy_1160_hvyslr_2"
+      }
+    },
+    {
+      "enemy_type": "元素",
+      "is_special": false,
+      "half": "second",
+      "group_index": 3,
+      "name": "元核孽生者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        34.4828,
+        51.7241
+      ],
+      "slots": {
+        "S": "元核孽生者",
+        "E": "富营养的滑动者",
+        "N": "底海滑动者"
+      },
+      "scores": {
+        "S": 32710,
+        "E": 5880,
+        "N": 4620
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1439_dslntf",
+        "N": "enemy_1148_dssbr",
+        "E": "enemy_1148_dssbr_2"
+      }
+    },
+    {
+      "enemy_type": "元素",
+      "is_special": false,
+      "half": "second",
+      "group_index": 4,
+      "name": "萨卡兹王庭军精锐术师",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        51.7241,
+        68.9655
+      ],
+      "slots": {
+        "S": "萨卡兹王庭军精锐术师",
+        "E": "萨卡兹王庭军精锐战士",
+        "N": "萨卡兹王庭军战士"
+      },
+      "scores": {
+        "S": 17400,
+        "E": 8360,
+        "N": 6180
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1275_dwlock_2",
+        "N": "enemy_1229_darmy",
+        "E": "enemy_1229_darmy_2"
+      }
+    },
+    {
+      "enemy_type": "元素",
+      "is_special": false,
+      "half": "second",
+      "group_index": 5,
+      "name": "假想敌：淤困",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        68.9655,
+        86.2069
+      ],
+      "slots": {
+        "S": "假想敌：淤困",
+        "E": "萨卡兹王庭军精锐战士",
+        "N": "萨卡兹王庭军战士"
+      },
+      "scores": {
+        "S": 39720,
+        "E": 8360,
+        "N": 6180
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_9007_acelem",
+        "N": "enemy_1229_darmy",
+        "E": "enemy_1229_darmy_2"
+      }
+    },
+    {
+      "enemy_type": "元素",
+      "is_special": false,
+      "half": "second",
+      "group_index": 6,
+      "name": "灼藤",
+      "terrain": "地面",
+      "weight": 8,
+      "prob": 0.137931,
+      "p_range_pct": [
+        86.2069,
+        100.0
+      ],
+      "slots": {
+        "S": "灼藤",
+        "E": "灼藤",
+        "N": "卷心籽"
+      },
+      "scores": {
+        "S": 17945,
+        "E": 17945,
+        "N": 5015
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_10067_ftsjc",
+        "N": "enemy_10065_ftzlc",
+        "E": "enemy_10067_ftsjc"
+      }
+    },
+    {
+      "enemy_type": "频次",
+      "is_special": false,
+      "half": "first",
+      "group_index": 1,
+      "name": "明鉴",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.263158,
+      "p_range_pct": [
+        0.0,
+        26.3158
+      ],
+      "slots": {
+        "S": "明鉴",
+        "E": "俗心",
+        "N": "磨砻"
+      },
+      "scores": {
+        "S": 5110,
+        "E": 4280,
+        "N": 3610
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1195_sfyin_2",
+        "N": "enemy_1195_sfyin",
+        "E": "enemy_1197_sfshu"
+      }
+    },
+    {
+      "enemy_type": "频次",
+      "is_special": false,
+      "half": "first",
+      "group_index": 2,
+      "name": "深池逐火精锐战士",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.263158,
+      "p_range_pct": [
+        26.3158,
+        52.6316
+      ],
+      "slots": {
+        "S": "深池逐火精锐战士",
+        "E": "深池逐火战士",
+        "N": "深池逐火战士"
+      },
+      "scores": {
+        "S": 7350,
+        "E": 6050,
+        "N": 6050
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1288_duskls_2",
+        "N": "enemy_1288_duskls",
+        "E": "enemy_1288_duskls"
+      }
+    },
+    {
+      "enemy_type": "频次",
+      "is_special": false,
+      "half": "first",
+      "group_index": 3,
+      "name": "俗心",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.263158,
+      "p_range_pct": [
+        52.6316,
+        78.9474
+      ],
+      "slots": {
+        "S": "俗心",
+        "E": "俗心",
+        "N": "磨砻"
+      },
+      "scores": {
+        "S": 4280,
+        "E": 4280,
+        "N": 3610
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1197_sfshu",
+        "N": "enemy_1195_sfyin",
+        "E": "enemy_1197_sfshu"
+      }
+    },
+    {
+      "enemy_type": "频次",
+      "is_special": false,
+      "half": "first",
+      "group_index": 4,
+      "name": "雅气",
+      "terrain": "地面",
+      "weight": 8,
+      "prob": 0.210526,
+      "p_range_pct": [
+        78.9474,
+        100.0
+      ],
+      "slots": {
+        "S": "雅气",
+        "E": "雅气",
+        "N": "磨砻"
+      },
+      "scores": {
+        "S": 5610,
+        "E": 5610,
+        "N": 3610
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1197_sfshu_2",
+        "N": "enemy_1195_sfyin",
+        "E": "enemy_1197_sfshu_2"
+      }
+    },
+    {
+      "enemy_type": "频次",
+      "is_special": false,
+      "half": "second",
+      "group_index": 1,
+      "name": "深池逐火护卫",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.25,
+      "p_range_pct": [
+        0.0,
+        25.0
+      ],
+      "slots": {
+        "S": "深池逐火护卫",
+        "E": "深池逐火精锐战士",
+        "N": "深池逐火战士"
+      },
+      "scores": {
+        "S": 13580,
+        "E": 7350,
+        "N": 6050
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1292_duskld",
+        "N": "enemy_1288_duskls",
+        "E": "enemy_1288_duskls_2"
+      }
+    },
+    {
+      "enemy_type": "频次",
+      "is_special": false,
+      "half": "second",
+      "group_index": 2,
+      "name": "沉沙",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.25,
+      "p_range_pct": [
+        25.0,
+        50.0
+      ],
+      "slots": {
+        "S": "沉沙",
+        "E": "俗心",
+        "N": "磨砻"
+      },
+      "scores": {
+        "S": 18390,
+        "E": 4280,
+        "N": 3610
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1207_sfji",
+        "N": "enemy_1195_sfyin",
+        "E": "enemy_1197_sfshu"
+      }
+    },
+    {
+      "enemy_type": "频次",
+      "is_special": false,
+      "half": "second",
+      "group_index": 3,
+      "name": "身观",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.25,
+      "p_range_pct": [
+        50.0,
+        75.0
+      ],
+      "slots": {
+        "S": "身观",
+        "E": "俗心",
+        "N": "磨砻"
+      },
+      "scores": {
+        "S": 12250,
+        "E": 4280,
+        "N": 3610
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1199_sfjin",
+        "N": "enemy_1195_sfyin",
+        "E": "enemy_1197_sfshu"
+      }
+    },
+    {
+      "enemy_type": "频次",
+      "is_special": false,
+      "half": "second",
+      "group_index": 4,
+      "name": "假想敌：再生",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.25,
+      "p_range_pct": [
+        75.0,
+        100.0
+      ],
+      "slots": {
+        "S": "假想敌：再生",
+        "E": "雅气",
+        "N": "俗心"
+      },
+      "scores": {
+        "S": 18520,
+        "E": 5610,
+        "N": 4280
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_9010_acpupp",
+        "N": "enemy_1197_sfshu",
+        "E": "enemy_1197_sfshu_2"
+      }
+    },
+    {
+      "enemy_type": "折射",
+      "is_special": false,
+      "half": "first",
+      "group_index": 1,
+      "name": "深池伙友卫队",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        0.0,
+        33.3333
+      ],
+      "slots": {
+        "S": "深池伙友卫队",
+        "E": "深池重甲卫士",
+        "N": "深池侦察兵"
+      },
+      "scores": {
+        "S": 22200,
+        "E": 12750,
+        "N": 4730
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1174_duholy",
+        "N": "enemy_1166_dusbr",
+        "E": "enemy_1170_dushld"
+      }
+    },
+    {
+      "enemy_type": "折射",
+      "is_special": false,
+      "half": "first",
+      "group_index": 2,
+      "name": "深池暗影术师",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        33.3333,
+        66.6667
+      ],
+      "slots": {
+        "S": "深池暗影术师",
+        "E": "深池方阵步兵",
+        "N": "深池侦察犬"
+      },
+      "scores": {
+        "S": 6510,
+        "E": 6400,
+        "N": 4300
+      },
+      "slot_aliases": {
+        "E": [
+          "深池方阵步兵"
+        ]
+      },
+      "slot_keys": {
+        "S": "enemy_1168_dumage",
+        "N": "enemy_1165_duhond",
+        "E": "enemy_1169_duphlx"
+      }
+    },
+    {
+      "enemy_type": "折射",
+      "is_special": false,
+      "half": "first",
+      "group_index": 3,
+      "name": "深池重甲卫士",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        66.6667,
+        100.0
+      ],
+      "slots": {
+        "S": "深池重甲卫士",
+        "E": "深池方阵步兵",
+        "N": "深池侦察兵"
+      },
+      "scores": {
+        "S": 12750,
+        "E": 6400,
+        "N": 4730
+      },
+      "slot_aliases": {
+        "E": [
+          "深池方阵步兵"
+        ]
+      },
+      "slot_keys": {
+        "S": "enemy_1170_dushld",
+        "N": "enemy_1166_dusbr",
+        "E": "enemy_1169_duphlx"
+      }
+    },
+    {
+      "enemy_type": "折射",
+      "is_special": false,
+      "half": "second",
+      "group_index": 1,
+      "name": "深池伙友卫队精英",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        0.0,
+        17.2414
+      ],
+      "slots": {
+        "S": "深池伙友卫队精英",
+        "E": "深池重甲卫士队长",
+        "N": "深池侦察队长"
+      },
+      "scores": {
+        "S": 28500,
+        "E": 16800,
+        "N": 6840
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1174_duholy_2",
+        "N": "enemy_1166_dusbr_2",
+        "E": "enemy_1170_dushld_2"
+      }
+    },
+    {
+      "enemy_type": "折射",
+      "is_special": false,
+      "half": "second",
+      "group_index": 2,
+      "name": "深池重甲卫士队长",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        17.2414,
+        34.4828
+      ],
+      "slots": {
+        "S": "深池重甲卫士队长",
+        "E": "深池方阵指挥官",
+        "N": "深池侦察队长"
+      },
+      "scores": {
+        "S": 16800,
+        "E": 9450,
+        "N": 6840
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1170_dushld_2",
+        "N": "enemy_1166_dusbr_2",
+        "E": "enemy_1169_duphlx_2"
+      }
+    },
+    {
+      "enemy_type": "折射",
+      "is_special": false,
+      "half": "second",
+      "group_index": 3,
+      "name": "守墓石像",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        34.4828,
+        51.7241
+      ],
+      "slots": {
+        "S": "守墓石像",
+        "E": "深池方阵指挥官",
+        "N": "深池侦察队长"
+      },
+      "scores": {
+        "S": 14400,
+        "E": 9450,
+        "N": 6840
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1172_dugago",
+        "N": "enemy_1166_dusbr_2",
+        "E": "enemy_1169_duphlx_2"
+      }
+    },
+    {
+      "enemy_type": "折射",
+      "is_special": false,
+      "half": "second",
+      "group_index": 4,
+      "name": "假想敌：镜膜",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        51.7241,
+        68.9655
+      ],
+      "slots": {
+        "S": "假想敌：镜膜",
+        "E": "深池重甲卫士队长",
+        "N": "深池侦察队长"
+      },
+      "scores": {
+        "S": 24800,
+        "E": 16800,
+        "N": 6840
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_9011_acrefr",
+        "N": "enemy_1166_dusbr_2",
+        "E": "enemy_1170_dushld_2"
+      }
+    },
+    {
+      "enemy_type": "折射",
+      "is_special": false,
+      "half": "second",
+      "group_index": 5,
+      "name": "深池伙友影刃精英",
+      "terrain": "地面",
+      "weight": 8,
+      "prob": 0.137931,
+      "p_range_pct": [
+        68.9655,
+        82.7586
+      ],
+      "slots": {
+        "S": "深池伙友影刃精英",
+        "E": "深池伙友卫队精英",
+        "N": "深池侦察犬"
+      },
+      "scores": {
+        "S": 19550,
+        "E": 28500,
+        "N": 4300
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1175_dushdo_2",
+        "N": "enemy_1165_duhond",
+        "E": "enemy_1174_duholy_2"
+      }
+    },
+    {
+      "enemy_type": "折射",
+      "is_special": false,
+      "half": "second",
+      "group_index": 6,
+      "name": "假想敌：镜眼",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        82.7586,
+        100.0
+      ],
+      "slots": {
+        "S": "假想敌：镜眼",
+        "E": "深池方阵指挥官",
+        "N": "假想敌：镜波"
+      },
+      "scores": {
+        "S": 21650,
+        "E": 9450,
+        "N": 8350
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_9039_acrefm",
+        "N": "enemy_9031_acrefd",
+        "E": "enemy_1169_duphlx_2"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "first",
+      "group_index": 1,
+      "name": "萨卡兹子裔集恨者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.2,
+      "p_range_pct": [
+        0.0,
+        20.0
+      ],
+      "slots": {
+        "S": "萨卡兹子裔集恨者",
+        "E": "萨卡兹子裔补给车",
+        "N": "萨卡兹子裔战士"
+      },
+      "scores": {
+        "S": 21460,
+        "E": 10380,
+        "N": 5750
+      },
+      "slot_aliases": {
+        "E": [
+          "萨卡兹子裔轰击者"
+        ]
+      },
+      "slot_keys": {
+        "S": "enemy_1226_dklord",
+        "N": "enemy_1222_dpvt",
+        "E": "enemy_1224_dsuply"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "first",
+      "group_index": 2,
+      "name": "萨卡兹子裔责罚者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.2,
+      "p_range_pct": [
+        20.0,
+        40.0
+      ],
+      "slots": {
+        "S": "萨卡兹子裔责罚者",
+        "E": "萨卡兹子裔轰击者",
+        "N": "萨卡兹子裔战士"
+      },
+      "scores": {
+        "S": 31420,
+        "E": 8820,
+        "N": 5750
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1362_dfat",
+        "N": "enemy_1222_dpvt",
+        "E": "enemy_1361_dthrow"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "first",
+      "group_index": 3,
+      "name": "萨卡兹子裔链术师",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.2,
+      "p_range_pct": [
+        40.0,
+        60.0
+      ],
+      "slots": {
+        "S": "萨卡兹子裔链术师",
+        "E": "萨卡兹子裔补给车",
+        "N": "萨卡兹子裔工匠"
+      },
+      "scores": {
+        "S": 15600,
+        "E": 10380,
+        "N": 8310
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1225_dkmage",
+        "N": "enemy_1223_dmech",
+        "E": "enemy_1224_dsuply"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "first",
+      "group_index": 4,
+      "name": "蕴核饲育者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.2,
+      "p_range_pct": [
+        60.0,
+        80.0
+      ],
+      "slots": {
+        "S": "蕴核饲育者",
+        "E": "诡核集养者",
+        "N": "单核掠食者"
+      },
+      "scores": {
+        "S": 22295,
+        "E": 9505,
+        "N": 5730
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1437_dsfull",
+        "N": "enemy_1433_dsbasi",
+        "E": "enemy_1436_dsdivi"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "first",
+      "group_index": 5,
+      "name": "变异巨岩蛛",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.2,
+      "p_range_pct": [
+        80.0,
+        100.0
+      ],
+      "slots": {
+        "S": "变异巨岩蛛",
+        "E": "变异岩蛛",
+        "N": "变异沙地兽"
+      },
+      "scores": {
+        "S": 18900,
+        "E": 4900,
+        "N": 4600
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1133_harchn",
+        "N": "enemy_1131_sbeast",
+        "E": "enemy_1132_sarchn"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "second",
+      "group_index": 1,
+      "name": "萨卡兹子裔集怒者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        0.0,
+        16.6667
+      ],
+      "slots": {
+        "S": "萨卡兹子裔集怒者",
+        "E": "萨卡兹子裔改装补给车",
+        "N": "萨卡兹子裔战士组长"
+      },
+      "scores": {
+        "S": 28460,
+        "E": 12930,
+        "N": 7220
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1226_dklord_2",
+        "N": "enemy_1222_dpvt_2",
+        "E": "enemy_1224_dsuply_2"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "second",
+      "group_index": 2,
+      "name": "萨卡兹子裔惩戒者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        16.6667,
+        33.3333
+      ],
+      "slots": {
+        "S": "萨卡兹子裔惩戒者",
+        "E": "萨卡兹子裔毁击者",
+        "N": "萨卡兹子裔战士组长"
+      },
+      "scores": {
+        "S": 42920,
+        "E": 11320,
+        "N": 7220
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1362_dfat_2",
+        "N": "enemy_1222_dpvt_2",
+        "E": "enemy_1361_dthrow_2"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "second",
+      "group_index": 3,
+      "name": "萨卡兹子裔链术师组长",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        33.3333,
+        50.0
+      ],
+      "slots": {
+        "S": "萨卡兹子裔链术师组长",
+        "E": "萨卡兹子裔改装补给车",
+        "N": "萨卡兹子裔工匠组长"
+      },
+      "scores": {
+        "S": 20550,
+        "E": 12930,
+        "N": 11010
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1225_dkmage_2",
+        "N": "enemy_1223_dmech_2",
+        "E": "enemy_1224_dsuply_2"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "second",
+      "group_index": 4,
+      "name": "异光体饲育者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        50.0,
+        66.6667
+      ],
+      "slots": {
+        "S": "异光体饲育者",
+        "E": "异光体集养者",
+        "N": "异光体掠食者"
+      },
+      "scores": {
+        "S": 24760,
+        "E": 11810,
+        "N": 7480
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1437_dsfull_2",
+        "N": "enemy_1433_dsbasi_2",
+        "E": "enemy_1436_dsdivi_2"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "second",
+      "group_index": 5,
+      "name": "“左手”泰特斯·白杨",
+      "terrain": "地面",
+      "weight": 0,
+      "prob": 0.0,
+      "p_range_pct": [
+        66.6667,
+        66.6667
+      ],
+      "slots": {
+        "S": "“左手”泰特斯·白杨",
+        "E": "沸血骑士团精锐",
+        "N": "锋盔骑士团学徒"
+      },
+      "scores": {
+        "S": 26000,
+        "E": 18650,
+        "N": 15000
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1104_lfkght_3",
+        "N": "enemy_1104_lfkght",
+        "E": "enemy_1103_wdkght_2"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "second",
+      "group_index": 6,
+      "name": "变异巨岩蛛α",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        66.6667,
+        83.3333
+      ],
+      "slots": {
+        "S": "变异巨岩蛛α",
+        "E": "变异岩蛛α",
+        "N": "变异沙地兽α"
+      },
+      "scores": {
+        "S": 24900,
+        "E": 6150,
+        "N": 5500
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1133_harchn_2",
+        "N": "enemy_1131_sbeast_2",
+        "E": "enemy_1132_sarchn_2"
+      }
+    },
+    {
+      "enemy_type": "复苏",
+      "is_special": false,
+      "half": "second",
+      "group_index": 7,
+      "name": "萨卡兹子裔寄生者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        83.3333,
+        100.0
+      ],
+      "slots": {
+        "S": "萨卡兹子裔寄生者",
+        "E": "萨卡兹骸骨卫士长",
+        "N": "新生血裔"
+      },
+      "scores": {
+        "S": 31510,
+        "E": 25000,
+        "N": 5160
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_9030_acpara",
+        "N": "enemy_1360_dfello",
+        "E": "enemy_1363_spnshd_2"
+      }
+    },
+    {
+      "enemy_type": "飞行",
+      "is_special": false,
+      "half": "first",
+      "group_index": 1,
+      "name": "法术大师A1",
+      "terrain": "空中",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        0.0,
+        17.2414
+      ],
+      "slots": {
+        "S": "法术大师A1",
+        "E": "妖怪MKII",
+        "N": "“萨科塔之翼”"
+      },
+      "scores": {
+        "S": 4295,
+        "E": 2800,
+        "N": 1590
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1041_lazerd",
+        "N": "enemy_10083_hlbird",
+        "E": "enemy_1005_yokai_2"
+      }
+    },
+    {
+      "enemy_type": "飞行",
+      "is_special": false,
+      "half": "first",
+      "group_index": 2,
+      "name": "护障",
+      "terrain": "空中",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        17.2414,
+        34.4828
+      ],
+      "slots": {
+        "S": "护障",
+        "E": "妖怪MKII",
+        "N": "妖怪"
+      },
+      "scores": {
+        "S": 6360,
+        "E": 2800,
+        "N": 950
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1355_mrfly",
+        "N": "enemy_1005_yokai",
+        "E": "enemy_1005_yokai_2"
+      }
+    },
+    {
+      "enemy_type": "飞行",
+      "is_special": false,
+      "half": "first",
+      "group_index": 3,
+      "name": "御4",
+      "terrain": "空中",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        34.4828,
+        51.7241
+      ],
+      "slots": {
+        "S": "御4",
+        "E": "妖怪MKII",
+        "N": "妖怪"
+      },
+      "scores": {
+        "S": 4510,
+        "E": 2800,
+        "N": 950
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1017_defdrn",
+        "N": "enemy_1005_yokai",
+        "E": "enemy_1005_yokai_2"
+      }
+    },
+    {
+      "enemy_type": "飞行",
+      "is_special": false,
+      "half": "first",
+      "group_index": 4,
+      "name": "“萨科塔之眼”",
+      "terrain": "空中",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        51.7241,
+        68.9655
+      ],
+      "slots": {
+        "S": "“萨科塔之眼”",
+        "E": "妖怪MKII",
+        "N": "“萨科塔之翼”"
+      },
+      "scores": {
+        "S": 11040,
+        "E": 2800,
+        "N": 1590
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_10084_hlegle",
+        "N": "enemy_10083_hlbird",
+        "E": "enemy_1005_yokai_2"
+      }
+    },
+    {
+      "enemy_type": "飞行",
+      "is_special": false,
+      "half": "first",
+      "group_index": 5,
+      "name": "远眺",
+      "terrain": "空中",
+      "weight": 10,
+      "prob": 0.172414,
+      "p_range_pct": [
+        68.9655,
+        86.2069
+      ],
+      "slots": {
+        "S": "远眺",
+        "E": "妖怪MKII",
+        "N": "妖怪"
+      },
+      "scores": {
+        "S": 6170,
+        "E": 2800,
+        "N": 950
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1407_hummbd",
+        "N": "enemy_1005_yokai",
+        "E": "enemy_1005_yokai_2"
+      }
+    },
+    {
+      "enemy_type": "飞行",
+      "is_special": false,
+      "half": "first",
+      "group_index": 6,
+      "name": "护障·P",
+      "terrain": "空中",
+      "weight": 8,
+      "prob": 0.137931,
+      "p_range_pct": [
+        86.2069,
+        100.0
+      ],
+      "slots": {
+        "S": "护障·P",
+        "E": "御4",
+        "N": "妖怪"
+      },
+      "scores": {
+        "S": 10390,
+        "E": 4510,
+        "N": 950
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1355_mrfly_2",
+        "N": "enemy_1005_yokai",
+        "E": "enemy_1017_defdrn"
+      }
+    },
+    {
+      "enemy_type": "飞行",
+      "is_special": false,
+      "half": "second",
+      "group_index": 1,
+      "name": "威龙",
+      "terrain": "空中",
+      "weight": 10,
+      "prob": 0.25,
+      "p_range_pct": [
+        0.0,
+        25.0
+      ],
+      "slots": {
+        "S": "威龙",
+        "E": "妖怪MKII",
+        "N": "妖怪"
+      },
+      "scores": {
+        "S": 33810,
+        "E": 2800,
+        "N": 950
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1005_yokai_3",
+        "N": "enemy_1005_yokai",
+        "E": "enemy_1005_yokai_2"
+      }
+    },
+    {
+      "enemy_type": "飞行",
+      "is_special": false,
+      "half": "second",
+      "group_index": 2,
+      "name": "帝国炮火先兆者",
+      "terrain": "空中",
+      "weight": 10,
+      "prob": 0.25,
+      "p_range_pct": [
+        25.0,
+        50.0
+      ],
+      "slots": {
+        "S": "帝国炮火先兆者",
+        "E": "妖怪MKII",
+        "N": "妖怪"
+      },
+      "scores": {
+        "S": 20550,
+        "E": 2800,
+        "N": 950
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1112_emppnt",
+        "N": "enemy_1005_yokai",
+        "E": "enemy_1005_yokai_2"
+      }
+    },
+    {
+      "enemy_type": "飞行",
+      "is_special": false,
+      "half": "second",
+      "group_index": 3,
+      "name": "法术大师A2",
+      "terrain": "空中",
+      "weight": 10,
+      "prob": 0.25,
+      "p_range_pct": [
+        50.0,
+        75.0
+      ],
+      "slots": {
+        "S": "法术大师A2",
+        "E": "寒霜",
+        "N": "妖怪MKII"
+      },
+      "scores": {
+        "S": 9615,
+        "E": 8890,
+        "N": 2800
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1041_lazerd_2",
+        "N": "enemy_1005_yokai_2",
+        "E": "enemy_1042_frostd"
+      }
+    },
+    {
+      "enemy_type": "飞行",
+      "is_special": false,
+      "half": "second",
+      "group_index": 4,
+      "name": "假想敌：黑云",
+      "terrain": "空中",
+      "weight": 10,
+      "prob": 0.25,
+      "p_range_pct": [
+        75.0,
+        100.0
+      ],
+      "slots": {
+        "S": "假想敌：黑云",
+        "E": "威龙",
+        "N": "妖怪MKII"
+      },
+      "scores": {
+        "S": 27010,
+        "E": 33810,
+        "N": 2800
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_9009_acfort",
+        "N": "enemy_1005_yokai_2",
+        "E": "enemy_1005_yokai_3"
+      }
+    },
+    {
+      "enemy_type": "持续",
+      "is_special": false,
+      "half": "first",
+      "group_index": 1,
+      "name": "深溟巢涌者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        0.0,
+        33.3333
+      ],
+      "slots": {
+        "S": "深溟巢涌者",
+        "E": "异光体掠食者",
+        "N": "单核掠食者"
+      },
+      "scores": {
+        "S": 12530,
+        "E": 7480,
+        "N": 5730
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1234_dsubrl",
+        "N": "enemy_1433_dsbasi",
+        "E": "enemy_1433_dsbasi_2"
+      }
+    },
+    {
+      "enemy_type": "持续",
+      "is_special": false,
+      "half": "first",
+      "group_index": 2,
+      "name": "萨卡兹枯朽战车",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        33.3333,
+        66.6667
+      ],
+      "slots": {
+        "S": "萨卡兹枯朽战车",
+        "E": "萨卡兹枯朽战士组长",
+        "N": "萨卡兹枯朽战士"
+      },
+      "scores": {
+        "S": 18030,
+        "E": 8110,
+        "N": 6760
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1272_nhtank",
+        "N": "enemy_1267_nhpbr",
+        "E": "enemy_1267_nhpbr_2"
+      }
+    },
+    {
+      "enemy_type": "持续",
+      "is_special": false,
+      "half": "first",
+      "group_index": 3,
+      "name": "逐腐兽",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.333333,
+      "p_range_pct": [
+        66.6667,
+        100.0
+      ],
+      "slots": {
+        "S": "逐腐兽",
+        "E": "萨卡兹枯朽战士组长",
+        "N": "萨卡兹枯朽战士"
+      },
+      "scores": {
+        "S": 15260,
+        "E": 8110,
+        "N": 6760
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1270_nhstlk",
+        "N": "enemy_1267_nhpbr",
+        "E": "enemy_1267_nhpbr_2"
+      }
+    },
+    {
+      "enemy_type": "持续",
+      "is_special": false,
+      "half": "second",
+      "group_index": 1,
+      "name": "富营养的巢涌者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.188679,
+      "p_range_pct": [
+        0.0,
+        18.8679
+      ],
+      "slots": {
+        "S": "富营养的巢涌者",
+        "E": "异光体掠食者",
+        "N": "异光体掠食者"
+      },
+      "scores": {
+        "S": 16630,
+        "E": 7480,
+        "N": 7480
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1234_dsubrl_2",
+        "N": "enemy_1433_dsbasi_2",
+        "E": "enemy_1433_dsbasi_2"
+      }
+    },
+    {
+      "enemy_type": "持续",
+      "is_special": false,
+      "half": "second",
+      "group_index": 2,
+      "name": "集团军重型火炮",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.188679,
+      "p_range_pct": [
+        18.8679,
+        37.7358
+      ],
+      "slots": {
+        "S": "集团军重型火炮",
+        "E": "萨卡兹枯朽战士组长",
+        "N": "萨卡兹枯朽战士组长"
+      },
+      "scores": {
+        "S": 13550,
+        "E": 8110,
+        "N": 8110
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_10122_uacann_2",
+        "N": "enemy_1267_nhpbr_2",
+        "E": "enemy_1267_nhpbr_2"
+      }
+    },
+    {
+      "enemy_type": "持续",
+      "is_special": false,
+      "half": "second",
+      "group_index": 3,
+      "name": "尖端萨卡兹枯朽战车",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.188679,
+      "p_range_pct": [
+        37.7358,
+        56.6038
+      ],
+      "slots": {
+        "S": "尖端萨卡兹枯朽战车",
+        "E": "疯狂的逐腐兽",
+        "N": "萨卡兹枯朽战士组长"
+      },
+      "scores": {
+        "S": 21530,
+        "E": 20160,
+        "N": 8110
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1272_nhtank_2",
+        "N": "enemy_1267_nhpbr_2",
+        "E": "enemy_1270_nhstlk_2"
+      }
+    },
+    {
+      "enemy_type": "持续",
+      "is_special": false,
+      "half": "second",
+      "group_index": 4,
+      "name": "假想敌：蚀裂",
+      "terrain": "地面",
+      "weight": 15,
+      "prob": 0.283019,
+      "p_range_pct": [
+        56.6038,
+        84.9057
+      ],
+      "slots": {
+        "S": "假想敌：蚀裂",
+        "E": "疯狂的逐腐兽",
+        "N": "萨卡兹枯朽战士组长"
+      },
+      "scores": {
+        "S": 18230,
+        "E": 20160,
+        "N": 8110
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_9006_actoxi",
+        "N": "enemy_1267_nhpbr_2",
+        "E": "enemy_1270_nhstlk_2"
+      }
+    },
+    {
+      "enemy_type": "持续",
+      "is_special": false,
+      "half": "second",
+      "group_index": 5,
+      "name": "疯狂的逐腐兽",
+      "terrain": "地面",
+      "weight": 8,
+      "prob": 0.150943,
+      "p_range_pct": [
+        84.9057,
+        100.0
+      ],
+      "slots": {
+        "S": "疯狂的逐腐兽",
+        "E": "萨卡兹枯朽战士组长",
+        "N": "萨卡兹枯朽战士"
+      },
+      "scores": {
+        "S": 20160,
+        "E": 8110,
+        "N": 6760
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1270_nhstlk_2",
+        "N": "enemy_1267_nhpbr",
+        "E": "enemy_1267_nhpbr_2"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "first",
+      "group_index": 1,
+      "name": "萨卡兹大剑组长",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        0.0,
+        16.6667
+      ],
+      "slots": {
+        "S": "萨卡兹大剑组长",
+        "E": "萨卡兹大剑手",
+        "N": "萨卡兹刀兵"
+      },
+      "scores": {
+        "S": 19650,
+        "E": 11340,
+        "N": 4660
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1010_demon_2",
+        "N": "enemy_1071_dftman",
+        "E": "enemy_1010_demon"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "first",
+      "group_index": 2,
+      "name": "粉碎攻坚手",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        16.6667,
+        33.3333
+      ],
+      "slots": {
+        "S": "粉碎攻坚手",
+        "E": "步兵",
+        "N": "宿主士兵"
+      },
+      "scores": {
+        "S": 18000,
+        "E": 4275,
+        "N": 4140
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1045_hammer",
+        "N": "enemy_1043_zomsbr",
+        "E": "enemy_1046_agent"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "first",
+      "group_index": 3,
+      "name": "拳师囚犯",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        33.3333,
+        50.0
+      ],
+      "slots": {
+        "S": "拳师囚犯",
+        "E": "老练囚犯",
+        "N": "普通囚犯"
+      },
+      "scores": {
+        "S": 12700,
+        "E": 9580,
+        "N": 7080
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1118_lidbox_2",
+        "N": "enemy_1116_liprr",
+        "E": "enemy_1116_liprr_2"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "first",
+      "group_index": 4,
+      "name": "高级军用猎狗",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        50.0,
+        66.6667
+      ],
+      "slots": {
+        "S": "高级军用猎狗",
+        "E": "军用猎狗",
+        "N": "猎狗pro"
+      },
+      "scores": {
+        "S": 6490,
+        "E": 5340,
+        "N": 3060
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1325_cbgpro_2",
+        "N": "enemy_1000_gopro_2",
+        "E": "enemy_1325_cbgpro"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "first",
+      "group_index": 5,
+      "name": "重犯",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        66.6667,
+        83.3333
+      ],
+      "slots": {
+        "S": "重犯",
+        "E": "老练囚犯",
+        "N": "普通囚犯"
+      },
+      "scores": {
+        "S": 25200,
+        "E": 9580,
+        "N": 7080
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1121_lifbos",
+        "N": "enemy_1116_liprr",
+        "E": "enemy_1116_liprr_2"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "first",
+      "group_index": 6,
+      "name": "弧光锋卫",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.166667,
+      "p_range_pct": [
+        83.3333,
+        100.0
+      ],
+      "slots": {
+        "S": "弧光锋卫",
+        "E": "莱茵生命防卫科高级成员",
+        "N": "Dor-1号失败品"
+      },
+      "scores": {
+        "S": 15300,
+        "E": 9325,
+        "N": 4450
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1328_cbjedi",
+        "N": "enemy_1251_lysyta",
+        "E": "enemy_1249_lysdb_2"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 1,
+      "name": "重装五十夫长",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        0.0,
+        9.0909
+      ],
+      "slots": {
+        "S": "重装五十夫长",
+        "E": "重装侦察兵",
+        "N": "宿主士兵"
+      },
+      "scores": {
+        "S": 48600,
+        "E": 21000,
+        "N": 4140
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1006_shield_3",
+        "N": "enemy_1043_zomsbr",
+        "E": "enemy_1402_tgshd_2"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 2,
+      "name": "弧光镜卫",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        9.0909,
+        18.1818
+      ],
+      "slots": {
+        "S": "弧光镜卫",
+        "E": "莱茵生命防卫科高级成员",
+        "N": "Dor-1号失败品"
+      },
+      "scores": {
+        "S": 23580,
+        "E": 9325,
+        "N": 4450
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1329_cbshld",
+        "N": "enemy_1251_lysyta",
+        "E": "enemy_1249_lysdb_2"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 3,
+      "name": "粉碎攻坚组长",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        18.1818,
+        27.2727
+      ],
+      "slots": {
+        "S": "粉碎攻坚组长",
+        "E": "宿主重装士兵",
+        "N": "宿主重装士兵"
+      },
+      "scores": {
+        "S": 33500,
+        "E": 15400,
+        "N": 15400
+      },
+      "slot_aliases": {
+        "E": [
+          "粉碎攻坚手"
+        ]
+      },
+      "slot_keys": {
+        "S": "enemy_1045_hammer_2",
+        "N": "enemy_1061_zomshd",
+        "E": "enemy_1061_zomshd"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 4,
+      "name": "访问团持盾者",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        27.2727,
+        36.3636
+      ],
+      "slots": {
+        "S": "访问团持盾者",
+        "E": "访问团老兵",
+        "N": "访问团新兵"
+      },
+      "scores": {
+        "S": 18160,
+        "E": 10400,
+        "N": 7600
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1387_winshd",
+        "N": "enemy_1381_winman",
+        "E": "enemy_1381_winman_2"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 5,
+      "name": "传奇重犯",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        36.3636,
+        45.4545
+      ],
+      "slots": {
+        "S": "传奇重犯",
+        "E": "强壮囚犯",
+        "N": "老练囚犯"
+      },
+      "scores": {
+        "S": 31500,
+        "E": 16100,
+        "N": 9580
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1121_lifbos_2",
+        "N": "enemy_1116_liprr_2",
+        "E": "enemy_1119_vofsd"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 6,
+      "name": "萨卡兹悖谬暴虐兵长",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        45.4545,
+        54.5455
+      ],
+      "slots": {
+        "S": "萨卡兹悖谬暴虐兵长",
+        "E": "萨卡兹大剑手",
+        "N": "萨卡兹枯朽辟路前锋"
+      },
+      "scores": {
+        "S": 33460,
+        "E": 11340,
+        "N": 7670
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1320_wdrrl_2",
+        "N": "enemy_1422_lrsldr_2",
+        "E": "enemy_1010_demon"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 7,
+      "name": "集团军中坚盾卫",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        54.5455,
+        63.6364
+      ],
+      "slots": {
+        "S": "集团军中坚盾卫",
+        "E": "宿主重装士兵",
+        "N": "宿主士兵"
+      },
+      "scores": {
+        "S": 35330,
+        "E": 15400,
+        "N": 4140
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_10124_uashld_2",
+        "N": "enemy_1043_zomsbr",
+        "E": "enemy_1061_zomshd"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 8,
+      "name": "测试用动力装甲",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        63.6364,
+        72.7273
+      ],
+      "slots": {
+        "S": "测试用动力装甲",
+        "E": "莱茵生命防卫科高级成员",
+        "N": "Dor-1号失败品"
+      },
+      "scores": {
+        "S": 16710,
+        "E": 9325,
+        "N": 4450
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1254_lypa_2",
+        "N": "enemy_1251_lysyta",
+        "E": "enemy_1249_lysdb_2"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 9,
+      "name": "渎罪奇美拉",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        72.7273,
+        81.8182
+      ],
+      "slots": {
+        "S": "渎罪奇美拉",
+        "E": "萨卡兹大剑手",
+        "N": "萨卡兹枯朽辟路前锋"
+      },
+      "scores": {
+        "S": 34750,
+        "E": 11340,
+        "N": 7670
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1425_lrcmra_2",
+        "N": "enemy_1422_lrsldr_2",
+        "E": "enemy_1010_demon"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 10,
+      "name": "弧光镜卫长",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        81.8182,
+        90.9091
+      ],
+      "slots": {
+        "S": "弧光镜卫长",
+        "E": "Dor-β号复制体",
+        "N": "Dor-α号失败品"
+      },
+      "scores": {
+        "S": 28180,
+        "E": 11400,
+        "N": 5300
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1329_cbshld_2",
+        "N": "enemy_1251_lysyta_2",
+        "E": "enemy_1252_lysytb_2"
+      }
+    },
+    {
+      "enemy_type": "特异",
+      "is_special": true,
+      "half": "second",
+      "group_index": 11,
+      "name": "萨卡兹穿刺手",
+      "terrain": "地面",
+      "weight": 10,
+      "prob": 0.090909,
+      "p_range_pct": [
+        90.9091,
+        100.0
+      ],
+      "slots": {
+        "S": "萨卡兹穿刺手",
+        "E": "萨卡兹大剑组长",
+        "N": "萨卡兹刀兵"
+      },
+      "scores": {
+        "S": 8820,
+        "E": 19650,
+        "N": 4660
+      },
+      "slot_aliases": {},
+      "slot_keys": {
+        "S": "enemy_1072_dlancer",
+        "N": "enemy_1071_dftman",
+        "E": "enemy_1010_demon_2"
+      }
+    }
+  ]
+}

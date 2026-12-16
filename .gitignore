@@ -1,0 +1,56 @@
+# Agent / 本地开发私有指令（不入开源库）
+AGENTS.md
+
+# 参考资料与根目录临时截图/打包产物
+参考项目/
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/*.bmp
+/*.exe
+/*.zip
+
+# 未使用的候选图标与旧静态素材目录
+assets/app_icons/
+assets/stronghold/enemy_type/
+assets/stronghold/type/
+
+# PyInstaller 与 Release 构建产物
+build/
+dist/
+release/
+*.egg-info/
+
+# Python 字节码、虚拟环境与测试缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pinyin_tmp/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本地运行时存档、偏好、日志与锁文件（仅保留通用 OCR 修正词典）
+user_data/*
+!user_data/ocr_fix.json
+
+# 本地开发/测试脚本与离线缓存（仅保留 PRTS 数据同步脚本）
+dev/*
+!dev/sync_prts_data.py
+tools/
+
+# 编辑器、环境变量与系统临时文件
+.vscode/
+.idea/
+.env
+.env.*
+*.log
+*.log.*
+*.bak.json
+*.bad-*
+*.tmp
+.DS_Store
+Thumbs.db
